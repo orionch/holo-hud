@@ -26,7 +26,7 @@ Everything is drawn with Pillow (3x supersampled, glow layers) and shown with a 
 
 ## Requirements
 
-Windows 10/11, Python 3.9+, `pip install pillow` (tkinter ships with the standard Windows Python installer).
+Windows 10/11, Python 3.9+. Install with `pip install git+https://github.com/orionch/holo-hud` (pulls in Pillow; tkinter ships with the standard Windows Python installer), or clone and run the examples directly.
 
 ## Quick start
 

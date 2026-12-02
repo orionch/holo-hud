@@ -1,1 +1,1 @@
-pillow>=9.1
+Pillow>=10.1

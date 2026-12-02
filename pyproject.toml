@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "holo-hud"
+version = "0.1.0"
+description = "Translucent click-through sci-fi HUD boxes and a radial fan menu for Windows (Pillow + layered windows)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["Pillow>=10.1"]
+classifiers = ["Operating System :: Microsoft :: Windows", "License :: OSI Approved :: MIT License"]
+
+[project.urls]
+Homepage = "https://github.com/orionch/holo-hud"
+
+[tool.setuptools]
+packages = ["holo_hud"]
